@@ -1,0 +1,62 @@
+.circle {
+  height: 60px;
+  width: 60px;
+  position: relative;
+  border-radius: 50%;
+  background: #4c2603;
+}
+
+.image {
+  position: absolute;
+  top: 10px;
+  left: 30px;
+  width: 60px;
+}
+
+.card {
+  width: 350px;
+  height: 500px;
+  position: relative;
+  padding: 40px;
+  display: flex;
+  gap: 30px;
+  flex-direction: column;
+  color: aliceblue;
+}
+
+.title {
+  font-size: 44px;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.desc {
+  line-height: 28px;
+  font-size: 18px;
+}
+
+.button {
+  font-size: 16px;
+  border-radius: 40px;
+  padding: 12px 25px;
+  position: absolute;
+  bottom: 40px;
+  border: none;
+  width: fit-content;
+  cursor: pointer;
+}
+
+
+@media (max-width:600px) {
+  .title{
+    font-size: 30px;
+  }
+
+  .button{
+    bottom: 30px;
+  }
+
+  .card{
+    height: 450px;
+  }
+}
