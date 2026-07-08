@@ -9,6 +9,7 @@ const App = () => {
       image: "./car1.svg",
       color: "#f45e27",
       color2: "#521a06",
+      id:1
     },
     {
       title: "SUVS",
@@ -16,6 +17,7 @@ const App = () => {
       image: "./car2.svg",
       color: "#096e6e ",
       color2: "#002323 ",
+      id:2
     },
     {
       title: "Luxury",
@@ -23,13 +25,14 @@ const App = () => {
       image: "./car3.svg",
       color: "#053222",
       color2: "#011c13",
+      id:3
     },
   ];
   return (
     <div className="wrapper roboto-condensed-f1 ">
       <div className="card-container">
         {arr.map((a) => (
-          <Card {...a} />
+          <Card {...a} key={a.id} />
         ))}
       </div>
     </div>
